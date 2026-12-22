@@ -22,6 +22,11 @@ python3 bruteguard/bruteguard.py bruteguard/sample_auth.log
 
 Each folder has its own README with full usage.
 
+## Notes
+
+- [linux-troubleshooting](./linux-troubleshooting/): five real Linux problems, from
+  stuck kernel updates to a silent WireGuard tunnel, with the diagnosis and fix
+
 ## Tests
 
 Every tool ships with unit tests ([pytest](https://pytest.org)):
